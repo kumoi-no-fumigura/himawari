@@ -1,0 +1,4297 @@
+{
+ "work": "短歌集 日まはり",
+ "work_id": "himawari",
+ "repo": "kumoi-no-fumigura/himawari",
+ "yomi": "たんかしゅう ひまわり",
+ "category": "近代歌集",
+ "kind": "kashu",
+ "description": {
+  "kind": "近代歌集",
+  "era": "昭和時代",
+  "author": "三好達治",
+  "desc": "三好達治の歌集（昭和 9 年）。"
+ },
+ "editions": [
+  {
+   "pid": "aozora",
+   "title": "三好達治全集第一卷",
+   "editor": "入力: kompass、校正: 杉浦鳥見",
+   "series": "青空文庫",
+   "publisher": "筑摩書房",
+   "year": 1964,
+   "pages": "",
+   "url": "https://www.aozora.gr.jp/cards/001749/card55869.html"
+  }
+ ],
+ "status": "未校正",
+ "license": {
+  "text": "CC0 1.0"
+ },
+ "translation": null,
+ "blocks": [
+  {
+   "id": "himawari-000001",
+   "pid": "aozora",
+   "pages": [],
+   "no": null,
+   "maki": "",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "短歌集　日まはり",
+   "sachu": "",
+   "poems": [],
+   "jo": true
+  },
+  {
+   "id": "himawari-000002",
+   "pid": "aozora",
+   "pages": [],
+   "no": 1,
+   "maki": "",
+   "bu": "",
+   "dai": "わが跫音",
+   "kotobagaki": "",
+   "author": "",
+   "text": "路をうつわが杖の音われは聴くわが生の音づれ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    9,
+    14
+   ]
+  },
+  {
+   "id": "himawari-000003",
+   "pid": "aozora",
+   "pages": [],
+   "no": 2,
+   "maki": "",
+   "bu": "",
+   "dai": "わが跫音",
+   "kotobagaki": "",
+   "author": "",
+   "text": "日まはりや床屋しづけき菜園に",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "himawari-000004",
+   "pid": "aozora",
+   "pages": [],
+   "no": 3,
+   "maki": "やま鳥",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "草生ふる電車線路をあしびきのやま鳥はつと走り越えにき",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    9,
+    14,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000005",
+   "pid": "aozora",
+   "pages": [],
+   "no": 4,
+   "maki": "白骨温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "うら山に銃の音せり時をへず　またも音せり鶫落ちけむ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    9,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000006",
+   "pid": "aozora",
+   "pages": [],
+   "no": 5,
+   "maki": "白骨温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "日のあたる石垣の裾の　鷄らたちて歩めり一羽のこれる",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    13,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000007",
+   "pid": "aozora",
+   "pages": [],
+   "no": 6,
+   "maki": "白骨温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "落葉松の林に入りぬ繍眼兒らはわれをさけつつ枝うつりする",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    9,
+    14,
+    21
+   ],
+   "ruby": [
+    {
+     "a": "繍眼兒",
+     "r": "めじろ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000008",
+   "pid": "aozora",
+   "pages": [],
+   "no": 7,
+   "maki": "白骨温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "もろもろの想ひのはてよ落葉松のしづ枝にたちて松の香をかぐ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    11,
+    22
+   ]
+  },
+  {
+   "id": "himawari-000009",
+   "pid": "aozora",
+   "pages": [],
+   "no": 8,
+   "maki": "白骨温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "これやこのさやかに胸にしのびいる落葉松の香ににし戀もがな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    16,
+    22
+   ]
+  },
+  {
+   "id": "himawari-000010",
+   "pid": "aozora",
+   "pages": [],
+   "no": 9,
+   "maki": "白骨温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "夕づつの　傾くころを谿あひの住ひの前に薪を割るひと",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    10,
+    14,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000011",
+   "pid": "aozora",
+   "pages": [],
+   "no": 10,
+   "maki": "白骨温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "夕ぐれの谿間に薪を割る人の鉈のうごきのあはれなるかも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    13,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000012",
+   "pid": "aozora",
+   "pages": [],
+   "no": 11,
+   "maki": "白骨温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "木枯しも四邊の山のをちをゆく靜けき庭に狐啼きたり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    14,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000013",
+   "pid": "aozora",
+   "pages": [],
+   "no": 12,
+   "maki": "白骨温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "きその夜も　この夜も水車小屋にきてただひとこゑを啼く狐かな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    10,
+    17,
+    24
+   ]
+  },
+  {
+   "id": "himawari-000014",
+   "pid": "aozora",
+   "pages": [],
+   "no": 13,
+   "maki": "白骨温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "戞然と狐啼きたり筆を擱きぬわが嘆かひも　歩み出でんとす",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    8,
+    13
+   ]
+  },
+  {
+   "id": "himawari-000015",
+   "pid": "aozora",
+   "pages": [],
+   "no": 14,
+   "maki": "白骨温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "めでたさは冬のはじめの山峽に太しき熊を獲てし狩くら",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    14,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000016",
+   "pid": "aozora",
+   "pages": [],
+   "no": 15,
+   "maki": "白骨温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "熊を割き酒ほがひせる　夜のふけの歌ごゑきけば山はかなしき",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    16,
+    22
+   ]
+  },
+  {
+   "id": "himawari-000017",
+   "pid": "aozora",
+   "pages": [],
+   "no": 16,
+   "maki": "行潦",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "秋の日の行潦の邊に　雀兒らこもごも來りみそぎするかも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    13,
+    19
+   ],
+   "ruby": [
+    {
+     "a": "行潦",
+     "r": "にはたづみ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000018",
+   "pid": "aozora",
+   "pages": [],
+   "no": 17,
+   "maki": "行潦",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "小春日の百日紅の枝　撓めつつ搖れつつ蟲を　食める雀兒",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    14,
+    18
+   ]
+  },
+  {
+   "id": "himawari-000019",
+   "pid": "aozora",
+   "pages": [],
+   "no": 18,
+   "maki": "行潦",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "あたたかき藥壜こそしみじみと手によろしけれ病みて秋更く",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    9,
+    14,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000020",
+   "pid": "aozora",
+   "pages": [],
+   "no": 19,
+   "maki": "行潦",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "友は來ね軒端にあそぶ雀兒のつばさのかげりわが書に落つ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    13,
+    20
+   ],
+   "ruby": [
+    {
+     "a": "書",
+     "r": "ふみ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000021",
+   "pid": "aozora",
+   "pages": [],
+   "no": 20,
+   "maki": "行潦",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "病ひいえてまた山川を戀ひそめぬ鴫にも似たるわがこころかな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    15,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000022",
+   "pid": "aozora",
+   "pages": [],
+   "no": 21,
+   "maki": "行潦",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "しみじみと世のみじかきを思ふかなこころしづかにあめつちを見む",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    16,
+    23
+   ]
+  },
+  {
+   "id": "himawari-000023",
+   "pid": "aozora",
+   "pages": [],
+   "no": 22,
+   "maki": "行潦",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "ひとしきり落葉は土にひそまりぬ御堂の影を飛べる黄の蝶",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    15,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000024",
+   "pid": "aozora",
+   "pages": [],
+   "no": 23,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "茜さすかの夕燒をよしといひ母ぢやと渡る冬の橋かな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    13,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000025",
+   "pid": "aozora",
+   "pages": [],
+   "no": 24,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "除夜の鐘川のあなたに起るらし汽車の遠音のとどろきくるも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    14,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000026",
+   "pid": "aozora",
+   "pages": [],
+   "no": 25,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "汽車のゆく遠音はきこゆ物置きの　亞鉛の屋根に猫とび下りつ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    11,
+    22
+   ],
+   "ruby": [
+    {
+     "a": "亞鉛",
+     "r": "なまこ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000027",
+   "pid": "aozora",
+   "pages": [],
+   "no": 26,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "色ふりし富士紡績の煉瓦塀その裏路をオートバイ行く",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    12,
+    17
+   ]
+  },
+  {
+   "id": "himawari-000028",
+   "pid": "aozora",
+   "pages": [],
+   "no": 27,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "堀割の夕ぐれをゆく艪のきしみ煙突はみなけむをなびかす",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    14,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000029",
+   "pid": "aozora",
+   "pages": [],
+   "no": 28,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "枯れ草の黄ばめるほどに夕陽さす韓國人の　屋根にある沓",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    11,
+    15,
+    25
+   ],
+   "ruby": [
+    {
+     "a": "韓國人",
+     "r": "からくにびと"
+    },
+    {
+     "a": "沓",
+     "r": "くつ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000030",
+   "pid": "aozora",
+   "pages": [],
+   "no": 29,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "大橋の橋の袂にもやひたるしも肥舟に鶺鴒ゐるも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    12,
+    17
+   ]
+  },
+  {
+   "id": "himawari-000031",
+   "pid": "aozora",
+   "pages": [],
+   "no": 30,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "汪洋と潮のみちくる　冬の橋わが見るときにともりけるかな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    13,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000032",
+   "pid": "aozora",
+   "pages": [],
+   "no": 31,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "霜の夜に　嘆かふこころ鏘然と鎧の袖のふれあふごとし",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    11,
+    14,
+    18
+   ],
+   "ruby": [
+    {
+     "a": "鏘然",
+     "r": "さうぜん"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000033",
+   "pid": "aozora",
+   "pages": [],
+   "no": 32,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "地にありて何はなけれど人情の　濃やかなるに泪はおつれ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    11,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000034",
+   "pid": "aozora",
+   "pages": [],
+   "no": 33,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "百ばかり枠に張りたる牛の革ほせる廣場に霰たばしる",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    13,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000035",
+   "pid": "aozora",
+   "pages": [],
+   "no": 34,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "曳船はゆくらゆくらに上りくるその煙突の注連飾りかな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    14,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000036",
+   "pid": "aozora",
+   "pages": [],
+   "no": 35,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "淡雪やうづのみづ兒の宮詣でうぶ衣のきぬのさやさやなるも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    13,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000037",
+   "pid": "aozora",
+   "pages": [],
+   "no": 36,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "雪のふる鎭守の宮の樟の木にごむ風船のゆれてかかれる",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    13,
+    18
+   ]
+  },
+  {
+   "id": "himawari-000038",
+   "pid": "aozora",
+   "pages": [],
+   "no": 37,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "網干せり腰蓑などもほしてあり家鴨ひそかに鳴きゐるところ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    14,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000039",
+   "pid": "aozora",
+   "pages": [],
+   "no": 38,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "裏戸でて蜜柑をむける女ありまがきの椿莟みかたしも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    13,
+    18
+   ],
+   "ruby": [
+    {
+     "a": "莟",
+     "r": "ふふ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000040",
+   "pid": "aozora",
+   "pages": [],
+   "no": 39,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "槻の木に大根ほせる　冬の家にピアノのなるもそぞろなりけれ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    14,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000041",
+   "pid": "aozora",
+   "pages": [],
+   "no": 40,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "晝の月わがゆくりなくうかがひし門のうちなる葱畑かな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    15,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000042",
+   "pid": "aozora",
+   "pages": [],
+   "no": 41,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "喘ぎこし月毛の馬は　暉にむかひながながし尿を放ちそめたり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    15,
+    22
+   ],
+   "ruby": [
+    {
+     "a": "暉",
+     "r": "ひ"
+    },
+    {
+     "a": "尿",
+     "r": "しと"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000043",
+   "pid": "aozora",
+   "pages": [],
+   "no": 42,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "京菜など菠薐草などつみし舟夕べのみづに泊ててうつれる",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    13,
+    19
+   ],
+   "ruby": [
+    {
+     "a": "泊",
+     "r": "は"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000044",
+   "pid": "aozora",
+   "pages": [],
+   "no": 43,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "たそがるる冬の沮洳地の　ものの秀に鵙一羽ゐて尾羽根つくろふ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    17,
+    22
+   ],
+   "ruby": [
+    {
+     "a": "沮洳地",
+     "r": "しよじよち"
+    },
+    {
+     "a": "秀",
+     "r": "ほ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000045",
+   "pid": "aozora",
+   "pages": [],
+   "no": 44,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "星月夜潮の落ちたる川べりの舟はみな泥にかたむける見ゆ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    13,
+    17
+   ],
+   "ruby": [
+    {
+     "a": "泥",
+     "r": "ひぢ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000046",
+   "pid": "aozora",
+   "pages": [],
+   "no": 45,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "霜の朝みづのなかにて番ひてし家鴨しづかにわかれけるかな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    14,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000047",
+   "pid": "aozora",
+   "pages": [],
+   "no": 46,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "曳船の　音はかすかにはたはたと森のあなたを移りゆきけり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    10,
+    15,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000048",
+   "pid": "aozora",
+   "pages": [],
+   "no": 47,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "橋の上に樂書をして遊ぶ子ら春をのせたる馬車もくるらし",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    13,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000049",
+   "pid": "aozora",
+   "pages": [],
+   "no": 48,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "若菜もゆ澱粉工場の　うら庭に雞のたたかふ晝もあはれや",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    14,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000050",
+   "pid": "aozora",
+   "pages": [],
+   "no": 49,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "出來島と　呼ばふ島なり乞食住む　川中島に春の草萌ゆ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    11,
+    20,
+    22
+   ],
+   "ruby": [
+    {
+     "a": "出來島",
+     "r": "できしま"
+    },
+    {
+     "a": "乞食",
+     "r": "かたゐ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000051",
+   "pid": "aozora",
+   "pages": [],
+   "no": 50,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "舟夫のつま艫に坐りて　櫛をとる朝のけしきも春めけるかな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    15,
+    21
+   ],
+   "ruby": [
+    {
+     "a": "舟夫",
+     "r": "かこ"
+    },
+    {
+     "a": "艫",
+     "r": "とも"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000052",
+   "pid": "aozora",
+   "pages": [],
+   "no": 51,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "荷を揚げし船の胴間に飼ひ兎　白きがひとつ跳ねて遊べり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    10,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000053",
+   "pid": "aozora",
+   "pages": [],
+   "no": 52,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "家鴨五羽おなじ形に睡りたりほとほと似たる影を印して",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    13,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000054",
+   "pid": "aozora",
+   "pages": [],
+   "no": 53,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "ひなた來る飴屋　無心に鉦うてり干潟の家鴨いろめきにけり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    15,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000055",
+   "pid": "aozora",
+   "pages": [],
+   "no": 54,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "丸橋と壁にしるせる　鍛冶屋あり南の軒に目じろを飼へり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    15,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000056",
+   "pid": "aozora",
+   "pages": [],
+   "no": 55,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "春のこし　水の香淡しとほき橋を荷馬車のわたる音のよろしも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    10,
+    15,
+    22
+   ]
+  },
+  {
+   "id": "himawari-000057",
+   "pid": "aozora",
+   "pages": [],
+   "no": 56,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "晝餉するころほひならし　舟大工畑の畔に焚火してをり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    15,
+    19
+   ],
+   "ruby": [
+    {
+     "a": "畔",
+     "r": "くろ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000058",
+   "pid": "aozora",
+   "pages": [],
+   "no": 57,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "石を斫る鑿の音冴ゆ藍ふかき　遠山なみも陽にかがよふや",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    9,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000059",
+   "pid": "aozora",
+   "pages": [],
+   "no": 58,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "春の雪やがて消えつつ森の樹の　木肌めでたく濡れそぼちけり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    10,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000060",
+   "pid": "aozora",
+   "pages": [],
+   "no": 59,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "一卷の　書をくはへし女狐の　石の像にも春の雪つむ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    10,
+    19,
+    21
+   ],
+   "ruby": [
+    {
+     "a": "書",
+     "r": "ふみ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000061",
+   "pid": "aozora",
+   "pages": [],
+   "no": 60,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "砂黄なる中洲の鼻にさざめけるさざら波はも潮の香淡し",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    14,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000062",
+   "pid": "aozora",
+   "pages": [],
+   "no": 61,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "春の日のうちならされし畝にゐる百舌の振舞ひ蟲はむらしも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    15,
+    21
+   ],
+   "ruby": [
+    {
+     "a": "畝",
+     "r": "うね"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000063",
+   "pid": "aozora",
+   "pages": [],
+   "no": 62,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "春はやき裸畑に家鴨二羽　相伴ひて畝を越えをり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    7,
+    16
+   ]
+  },
+  {
+   "id": "himawari-000064",
+   "pid": "aozora",
+   "pages": [],
+   "no": 63,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "金絲雀らきほひ啼くかも街角の　味噌賣る店の春のひととき",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    11,
+    21
+   ],
+   "ruby": [
+    {
+     "a": "金絲雀",
+     "r": "カナリア"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000065",
+   "pid": "aozora",
+   "pages": [],
+   "no": 64,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "韓國の翁は笊をつくりつつかそかに洟をすすりけるかも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    12,
+    18
+   ],
+   "ruby": [
+    {
+     "a": "韓國",
+     "r": "からくに"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000066",
+   "pid": "aozora",
+   "pages": [],
+   "no": 65,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "川べりの冬菜畑の　石たたきしまらくありて飛びて啼きしか",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    13,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000067",
+   "pid": "aozora",
+   "pages": [],
+   "no": 66,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "黄梅を窗に置きたり川べりの古自轉車を商ふ家居",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    9,
+    13,
+    18
+   ]
+  },
+  {
+   "id": "himawari-000068",
+   "pid": "aozora",
+   "pages": [],
+   "no": 67,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "牛の革ほせる廣場に赭牛の草食みゐるもあはれなるかな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    9,
+    12,
+    18
+   ]
+  },
+  {
+   "id": "himawari-000069",
+   "pid": "aozora",
+   "pages": [],
+   "no": 68,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "春の野は堤に來りははそはの母ぢやと嫁菜摘ままくなりぬ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    8,
+    17
+   ]
+  },
+  {
+   "id": "himawari-000070",
+   "pid": "aozora",
+   "pages": [],
+   "no": 69,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "ふと家鴨片脚あげてものおもふその蹼の光に透くや",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    14,
+    18
+   ],
+   "ruby": [
+    {
+     "a": "蹼",
+     "r": "みづかき"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000071",
+   "pid": "aozora",
+   "pages": [],
+   "no": 70,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "路のべに鼻なし男鋸の　目をたててをり春の晝すぎ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    8,
+    18
+   ]
+  },
+  {
+   "id": "himawari-000072",
+   "pid": "aozora",
+   "pages": [],
+   "no": 71,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "片町の築地にほせる目じろ籠なほししづける三つならべたり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    13,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000073",
+   "pid": "aozora",
+   "pages": [],
+   "no": 72,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "花咲ける椿の蔭にさくさくと林檎を噛める馬方ふたり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    8,
+    13,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000074",
+   "pid": "aozora",
+   "pages": [],
+   "no": 73,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "晝の月米屋の軒にしき啼ける雲雀の咽喉のうす赤きかな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    13,
+    19
+   ],
+   "ruby": [
+    {
+     "a": "咽喉",
+     "r": "のど"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000075",
+   "pid": "aozora",
+   "pages": [],
+   "no": 74,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "樟の木の春の落葉は地に滿てり仔犬走らせ遊べるをみな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    14,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000076",
+   "pid": "aozora",
+   "pages": [],
+   "no": 75,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "わが妹を　姉を送りし火葬場の遙かに見ゆる野に來つるかも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    10,
+    14,
+    20
+   ],
+   "ruby": [
+    {
+     "a": "妹",
+     "r": "いも"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000077",
+   "pid": "aozora",
+   "pages": [],
+   "no": 76,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "船に住む　少女なるらし寺の井ゆ桶に水みていま歸りゆく",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    11,
+    15,
+    20
+   ],
+   "ruby": [
+    {
+     "a": "少女",
+     "r": "をとめ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000078",
+   "pid": "aozora",
+   "pages": [],
+   "no": 77,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "はつはつとモーターの音いそがしく錨を捲けり浚渫船は",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    16,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000079",
+   "pid": "aozora",
+   "pages": [],
+   "no": 78,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "この郷に　つばくら來り春の風ひねもす渡る樟の木の森",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    11,
+    14,
+    20
+   ],
+   "ruby": [
+    {
+     "a": "郷",
+     "r": "さと"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000080",
+   "pid": "aozora",
+   "pages": [],
+   "no": 79,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "鳶の舞ふ　橋をわたりて髭しろき朝鮮人にもの問はれけり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    11,
+    15,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000081",
+   "pid": "aozora",
+   "pages": [],
+   "no": 80,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "春水に婆娑と錨をうちたりし赤きジャケツのうら若き船夫",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    13,
+    20
+   ],
+   "ruby": [
+    {
+     "a": "船夫",
+     "r": "かこ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000082",
+   "pid": "aozora",
+   "pages": [],
+   "no": 81,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "海ちかき春のはじめもかなしけれ癩病院の屋根の赤旗",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    15,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000083",
+   "pid": "aozora",
+   "pages": [],
+   "no": 82,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "非人小舍　樹の間にたてり日はうらら鮒つる人もゐて默したり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    12,
+    17,
+    22
+   ],
+   "ruby": [
+    {
+     "a": "默",
+     "r": "もだ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000084",
+   "pid": "aozora",
+   "pages": [],
+   "no": 83,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "女きて橋のてすりにもの干せり煙のながれはやき春の日",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    14,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000085",
+   "pid": "aozora",
+   "pages": [],
+   "no": 84,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "ほの暗き　橋の蔭より川しもの橋二つ見えて家鴨游げり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    10,
+    14,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000086",
+   "pid": "aozora",
+   "pages": [],
+   "no": 85,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "いただきになにの古巣か透いて見ゆ老いのくすしき銀杏のおほ樹",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    16,
+    23
+   ]
+  },
+  {
+   "id": "himawari-000087",
+   "pid": "aozora",
+   "pages": [],
+   "no": 86,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "善念寺いてふ古りたるこの寺に人をたばかる狸すむてふ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    14,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000088",
+   "pid": "aozora",
+   "pages": [],
+   "no": 87,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "桃の村熊の浦てふ大關の淺葱の幟はためける路",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    11,
+    15
+   ]
+  },
+  {
+   "id": "himawari-000089",
+   "pid": "aozora",
+   "pages": [],
+   "no": 88,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "菜の畝を踏み越え　たたしうなじあげ遠見をしつつ　啼く雲雀かな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    12,
+    17
+   ]
+  },
+  {
+   "id": "himawari-000090",
+   "pid": "aozora",
+   "pages": [],
+   "no": 89,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "雀らは葱の畑ゆとびたちて葱の畑に入りてひそけし",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    12,
+    16
+   ]
+  },
+  {
+   "id": "himawari-000091",
+   "pid": "aozora",
+   "pages": [],
+   "no": 90,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "畑を鋤く牛の歩よりややはやく綿を積みたる　船のぼりきぬ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    9,
+    14
+   ],
+   "ruby": [
+    {
+     "a": "歩",
+     "r": "あし"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000092",
+   "pid": "aozora",
+   "pages": [],
+   "no": 91,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "桃の花ひともと咲きて散りにけるこの踏切ゆ遠き海見ゆ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    15,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000093",
+   "pid": "aozora",
+   "pages": [],
+   "no": 92,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "新緑の樟の小徑にきて坐るこのしあはせをひとりごちたり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    12,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000094",
+   "pid": "aozora",
+   "pages": [],
+   "no": 93,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "黄なる蝶橋の欄干をまつすぐに飛びて消ぬがに馬を越えたり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    14,
+    21
+   ],
+   "ruby": [
+    {
+     "a": "欄干",
+     "r": "てすり"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000095",
+   "pid": "aozora",
+   "pages": [],
+   "no": 94,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "若芽萌ゆ　銀杏のおほ樹ここだくのほつ枝を風に搖れり日すがら",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    11,
+    16,
+    25
+   ]
+  },
+  {
+   "id": "himawari-000096",
+   "pid": "aozora",
+   "pages": [],
+   "no": 95,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "猫の仔の三匹は死に一匹は死ななんとする枳殼の庭",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    9,
+    19
+   ],
+   "ruby": [
+    {
+     "a": "枳殼",
+     "r": "からたち"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000097",
+   "pid": "aozora",
+   "pages": [],
+   "no": 96,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "牝雞らうばらの垣をいでにけり日向の砂に河豚のまろべる",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    14,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000098",
+   "pid": "aozora",
+   "pages": [],
+   "no": 97,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "霧雨の春の堤を歩む猫かそかになきて尾をたらしたれ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    10,
+    17
+   ]
+  },
+  {
+   "id": "himawari-000099",
+   "pid": "aozora",
+   "pages": [],
+   "no": 98,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "花柑子ひともとありて影まろき川中島の蠶豆の畑",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    14,
+    18
+   ],
+   "ruby": [
+    {
+     "a": "蠶豆",
+     "r": "そらまめ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000100",
+   "pid": "aozora",
+   "pages": [],
+   "no": 99,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "めじろ鳥　ひととき啼かずたをやかに籠の格子の影を身にして",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    12,
+    17,
+    22
+   ]
+  },
+  {
+   "id": "himawari-000101",
+   "pid": "aozora",
+   "pages": [],
+   "no": 100,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "行々子　ひまなく啼けり時をりにまじりて啼くは何の鳥ぞも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    11,
+    15,
+    22
+   ]
+  },
+  {
+   "id": "himawari-000102",
+   "pid": "aozora",
+   "pages": [],
+   "no": 101,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "尾をあげて尿を放つ黒き牛花野にあるもあはれ深けれ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    12,
+    18
+   ],
+   "ruby": [
+    {
+     "a": "尿",
+     "r": "いばり"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000103",
+   "pid": "aozora",
+   "pages": [],
+   "no": 102,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "麺麭はこぶ車走りぬ粉糠雨けむる五月の朝の麺麭の香",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    12,
+    18
+   ]
+  },
+  {
+   "id": "himawari-000104",
+   "pid": "aozora",
+   "pages": [],
+   "no": 103,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "ふと杖に　ふれて碎けし蒲公英の實の飛ぶ方の工場の音",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    11,
+    15,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000105",
+   "pid": "aozora",
+   "pages": [],
+   "no": 104,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "たそがれの醤油倉の香をきけば盜みをしたるごとくかなしき",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    14,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000106",
+   "pid": "aozora",
+   "pages": [],
+   "no": 105,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "むきむきに空を指したる麥の穗のいまは動かず黄ばみ衰ふ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    15,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000107",
+   "pid": "aozora",
+   "pages": [],
+   "no": 106,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "日も暮れぬ家鴨の群れを追ひやらふ媼の聲の水にひびかひ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    16,
+    20
+   ],
+   "ruby": [
+    {
+     "a": "媼",
+     "r": "おうな"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000108",
+   "pid": "aozora",
+   "pages": [],
+   "no": 107,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "茱萸あかき庭にひそめる娘子ら木の實を盜む晝ふかみかも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    14,
+    20
+   ],
+   "ruby": [
+    {
+     "a": "茱萸",
+     "r": "ぐみ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000109",
+   "pid": "aozora",
+   "pages": [],
+   "no": 108,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "砂の上に尾なき蜥蜴もでて遊ぶ川中島の南瓜畑や",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    14,
+    18
+   ],
+   "ruby": [
+    {
+     "a": "南瓜畑",
+     "r": "かぼちやばたけ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000110",
+   "pid": "aozora",
+   "pages": [],
+   "no": 109,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "𢌞船をここに舫ひて　何かよぶ男のたてる紫蘇畑かな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    15,
+    20
+   ],
+   "ruby": [
+    {
+     "a": "舫",
+     "r": "もや"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000111",
+   "pid": "aozora",
+   "pages": [],
+   "no": 110,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "母と子の羊が二匹黄昏を　めづるさませり草の堤に",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    8,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000112",
+   "pid": "aozora",
+   "pages": [],
+   "no": 111,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "新造の舟成らんとす　鑿の音や六月三日茄子の花さく",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    14,
+    18
+   ]
+  },
+  {
+   "id": "himawari-000113",
+   "pid": "aozora",
+   "pages": [],
+   "no": 112,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "鳶一羽甘薯畑に下りんとす癩病院に近き河じり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    12,
+    16
+   ]
+  },
+  {
+   "id": "himawari-000114",
+   "pid": "aozora",
+   "pages": [],
+   "no": 113,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "浪の音　草の葉の聲河じりに雲雀囀るうす曇りかな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    9,
+    13,
+    17
+   ]
+  },
+  {
+   "id": "himawari-000115",
+   "pid": "aozora",
+   "pages": [],
+   "no": 114,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "一村の　墓地をかこみてつらなれる淀河じりの薯畑かな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    11,
+    16,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000116",
+   "pid": "aozora",
+   "pages": [],
+   "no": 115,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "河口の靄に島見ゆ遙かなる　島に動ける起重機も見ゆ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    8,
+    18
+   ]
+  },
+  {
+   "id": "himawari-000117",
+   "pid": "aozora",
+   "pages": [],
+   "no": 116,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "消防夫三人よりて仰ぎゐる詰所の軒のつばくらの雛",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    12,
+    17
+   ]
+  },
+  {
+   "id": "himawari-000118",
+   "pid": "aozora",
+   "pages": [],
+   "no": 117,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "夏は來ぬつばくらの子が親をよぶ瓜の花より黄なる嘴",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    15,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000119",
+   "pid": "aozora",
+   "pages": [],
+   "no": 118,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "閘門の　番所の庭に咲ける花　爪きり草を蟹よ爪きれ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    9,
+    19,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000120",
+   "pid": "aozora",
+   "pages": [],
+   "no": 119,
+   "maki": "神崎川附近",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "氷挽く鋸の音いさぎよき氷室の軒をいづるつばくら",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    11,
+    16
+   ]
+  },
+  {
+   "id": "himawari-000121",
+   "pid": "aozora",
+   "pages": [],
+   "no": 120,
+   "maki": "をりふしの歌",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "柿の花狹筵に散る春の日の少年の日も人を戀ひゐし",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    12,
+    17
+   ],
+   "ruby": [
+    {
+     "a": "狹筵",
+     "r": "さむしろ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000122",
+   "pid": "aozora",
+   "pages": [],
+   "no": 121,
+   "maki": "をりふしの歌",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "蝉のころ松の丘べをゆくときはかなしきほどの思ひ出もよし",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    14,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000123",
+   "pid": "aozora",
+   "pages": [],
+   "no": 122,
+   "maki": "をりふしの歌",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "火食鳥土を啄む網の外に幾輪咲きし向日葵の花",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    11,
+    16
+   ],
+   "ruby": [
+    {
+     "a": "外",
+     "r": "と"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000124",
+   "pid": "aozora",
+   "pages": [],
+   "no": 123,
+   "maki": "をりふしの歌",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "松が枝に寄生木の實もうれにけむ日にしばらくを鵯どりなくも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    15,
+    22
+   ]
+  },
+  {
+   "id": "himawari-000125",
+   "pid": "aozora",
+   "pages": [],
+   "no": 124,
+   "maki": "をりふしの歌",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "百ばかり枯萱山の日おもてに鴉下りゐる冬ふかみかも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    13,
+    18
+   ]
+  },
+  {
+   "id": "himawari-000126",
+   "pid": "aozora",
+   "pages": [],
+   "no": 125,
+   "maki": "信濃路",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "水浴みし山の乙女ら　おのもおのもほとをかくして立ちにけるかも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    16,
+    23
+   ]
+  },
+  {
+   "id": "himawari-000127",
+   "pid": "aozora",
+   "pages": [],
+   "no": 126,
+   "maki": "信濃路",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "小淺間の　緑の袖に大淺間額をかくすとうなじこごめし",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    9,
+    12,
+    18
+   ],
+   "ruby": [
+    {
+     "a": "額",
+     "r": "ぬか"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000128",
+   "pid": "aozora",
+   "pages": [],
+   "no": 127,
+   "maki": "信濃路",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "高原の甘藍畑ゆたつ鳥の淺間が嶽にむかふひと列",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    11,
+    16
+   ],
+   "ruby": [
+    {
+     "a": "高原",
+     "r": "たかはら"
+    },
+    {
+     "a": "甘藍畑",
+     "r": "きやべつばたけ"
+    },
+    {
+     "a": "列",
+     "r": "つら"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000129",
+   "pid": "aozora",
+   "pages": [],
+   "no": 128,
+   "maki": "信濃路",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "大鴉枝豆青き畦にゐて肩かがやかしかへりみするも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    2,
+    10,
+    16
+   ]
+  },
+  {
+   "id": "himawari-000130",
+   "pid": "aozora",
+   "pages": [],
+   "no": 129,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "山の湯の軒端の籠に　なれて歌ふ丹の頬鳥の鷽の鳥かな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    15,
+    20
+   ],
+   "ruby": [
+    {
+     "a": "丹",
+     "r": "に"
+    },
+    {
+     "a": "頬鳥",
+     "r": "ほほどり"
+    },
+    {
+     "a": "鷽",
+     "r": "うそ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000131",
+   "pid": "aozora",
+   "pages": [],
+   "no": 130,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "山の湯の軒端の籠に　なれて眠る鷽の小鳥を燭を秉りて見し",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    15,
+    20
+   ],
+   "ruby": [
+    {
+     "a": "燭",
+     "r": "ひ"
+    },
+    {
+     "a": "秉",
+     "r": "と"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000132",
+   "pid": "aozora",
+   "pages": [],
+   "no": 131,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "みすず刈る信濃の國の　蚤をとるとランプの蕊をまさらしめたる",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    16,
+    22
+   ]
+  },
+  {
+   "id": "himawari-000133",
+   "pid": "aozora",
+   "pages": [],
+   "no": 132,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "油蝉なくが靜けし樺の森の梢に淡き晝の月見ゆ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    8,
+    12,
+    16
+   ]
+  },
+  {
+   "id": "himawari-000134",
+   "pid": "aozora",
+   "pages": [],
+   "no": 133,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "澁の湯へ駄馬も下りぬ雷の後　ほととぎす啼く志賀の高原",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    10,
+    21
+   ],
+   "ruby": [
+    {
+     "a": "高原",
+     "r": "たかはら"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000135",
+   "pid": "aozora",
+   "pages": [],
+   "no": 134,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "鶺鴒の　足跡ありてめぐりたるテニスコートの水溜りかな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    9,
+    14,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000136",
+   "pid": "aozora",
+   "pages": [],
+   "no": 135,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "蛇の皮ほろりほろりと轉がりぬ白き雞ろの後ろにちかく",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    14,
+    19
+   ],
+   "ruby": [
+    {
+     "a": "雞",
+     "r": "かけ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000137",
+   "pid": "aozora",
+   "pages": [],
+   "no": 136,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "牝雞らふふみ鳴きする　日の日なか洗濯ものに虻のとまれる",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    16,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000138",
+   "pid": "aozora",
+   "pages": [],
+   "no": 137,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "虹の橋　谿にかけたり七彩の橋の袂になける鶯",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    10,
+    13,
+    17
+   ]
+  },
+  {
+   "id": "himawari-000139",
+   "pid": "aozora",
+   "pages": [],
+   "no": 138,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "女客　白き靴ぬぎ石の上に干してしばらく　そこに立ちたり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    8,
+    12,
+    15
+   ]
+  },
+  {
+   "id": "himawari-000140",
+   "pid": "aozora",
+   "pages": [],
+   "no": 139,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "白き馬郵便物をのせてきぬ燕むらがる山の湯の宿",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    12,
+    17
+   ]
+  },
+  {
+   "id": "himawari-000141",
+   "pid": "aozora",
+   "pages": [],
+   "no": 140,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "山畑に馬鈴薯の花さけりつばくら番ふ八月の晝",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    11,
+    17
+   ],
+   "ruby": [
+    {
+     "a": "馬鈴薯",
+     "r": "じやがたらいも"
+    },
+    {
+     "a": "番",
+     "r": "つが"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000142",
+   "pid": "aozora",
+   "pages": [],
+   "no": 141,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "ひなぐもるこの裏山の道標に鶺鴒一羽嘴をとぎゐし",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    13,
+    17
+   ],
+   "ruby": [
+    {
+     "a": "道標",
+     "r": "だうへう"
+    },
+    {
+     "a": "嘴",
+     "r": "はし"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000143",
+   "pid": "aozora",
+   "pages": [],
+   "no": 142,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "油蝉　山毛欅にきたりてしまらくは川瀬の音を歌ひけしたり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    11,
+    16,
+    21
+   ],
+   "ruby": [
+    {
+     "a": "山毛欅",
+     "r": "ぶな"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000144",
+   "pid": "aozora",
+   "pages": [],
+   "no": 143,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "山兎　箱に飼はれてあるときは伸びして見せつあはれ深しも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    9,
+    14,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000145",
+   "pid": "aozora",
+   "pages": [],
+   "no": 144,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "向つ山人の住まざるまろ山の青草山に雲の影見ゆ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    13,
+    17
+   ]
+  },
+  {
+   "id": "himawari-000146",
+   "pid": "aozora",
+   "pages": [],
+   "no": 145,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "まらうどの熊蜂ひとり卓をしむ南瓜の花の黄なる部屋かな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    14,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000147",
+   "pid": "aozora",
+   "pages": [],
+   "no": 146,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "路のべに　子らの築きたるこれはこれ山鳩の墓野兎の墓",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    12,
+    17,
+    21
+   ],
+   "ruby": [
+    {
+     "a": "築",
+     "r": "つ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000148",
+   "pid": "aozora",
+   "pages": [],
+   "no": 147,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "蜻蛉よりやや高く飛ぶ　秋の雲光りかがよひ山に入るかも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    14,
+    20
+   ],
+   "ruby": [
+    {
+     "a": "蜻蛉",
+     "r": "あきつ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000149",
+   "pid": "aozora",
+   "pages": [],
+   "no": 148,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "藥師湯の赭土庭にたつ馬の尾をふる影もさやけし　秋は",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    12,
+    18
+   ],
+   "ruby": [
+    {
+     "a": "赭土庭",
+     "r": "あかつちには"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000150",
+   "pid": "aozora",
+   "pages": [],
+   "no": 149,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "天狗湯の天狗の宮の小太鼓をうつ戲れも秋は身にしむ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    13,
+    18
+   ]
+  },
+  {
+   "id": "himawari-000151",
+   "pid": "aozora",
+   "pages": [],
+   "no": 150,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "馬糞茸はかなき命寄りて生ふるそのまろ山を見つつをかしき",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    14,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000152",
+   "pid": "aozora",
+   "pages": [],
+   "no": 151,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "南瓜うれこの一山の岩燕數をへりつつ秋ふかみけり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    11,
+    17
+   ],
+   "ruby": [
+    {
+     "a": "一山",
+     "r": "いちざん"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000153",
+   "pid": "aozora",
+   "pages": [],
+   "no": 152,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "上林　澁の方よりしまきくる夕立雨に岩燕まふ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    8,
+    13,
+    17
+   ],
+   "ruby": [
+    {
+     "a": "上林",
+     "r": "かんばやし"
+    },
+    {
+     "a": "澁",
+     "r": "しぶ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000154",
+   "pid": "aozora",
+   "pages": [],
+   "no": 153,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "爪黄なる蟹の甲羅にたまゆらの　水の飛沫のうつりてあるかも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    9,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000155",
+   "pid": "aozora",
+   "pages": [],
+   "no": 154,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "黒き蝶物置小屋の小廂にとまりて歩む秋の朝のま",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    11,
+    17
+   ]
+  },
+  {
+   "id": "himawari-000156",
+   "pid": "aozora",
+   "pages": [],
+   "no": 155,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "婢きてわが住む部屋に音をたてて掃くさま見ゆこのうら山ゆ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    15,
+    21
+   ],
+   "ruby": [
+    {
+     "a": "婢",
+     "r": "をんな"
+    },
+    {
+     "a": "掃",
+     "r": "はは"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000157",
+   "pid": "aozora",
+   "pages": [],
+   "no": 156,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "山畑にトマトやうやく色づきし二百十日の晝のしづけさ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    14,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000158",
+   "pid": "aozora",
+   "pages": [],
+   "no": 157,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "秋立ちし山懷ろの葱畑に雲母の羽をいこふ蜻蛉ら",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    11,
+    16
+   ],
+   "ruby": [
+    {
+     "a": "雲母",
+     "r": "きらら"
+    },
+    {
+     "a": "蜻蛉",
+     "r": "あきつ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000159",
+   "pid": "aozora",
+   "pages": [],
+   "no": 158,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "あけの雲黒姫山をつつみたりテニスコートに鳴ける馬追ひ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    13,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000160",
+   "pid": "aozora",
+   "pages": [],
+   "no": 159,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "晝の雲舟のさまして動かざる鹿島鎗てふ藍の山かな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    13,
+    18
+   ]
+  },
+  {
+   "id": "himawari-000161",
+   "pid": "aozora",
+   "pages": [],
+   "no": 160,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "牝雞ら二羽三羽きて路の上に蝗の蟲を　捕へけるかも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    9,
+    13
+   ]
+  },
+  {
+   "id": "himawari-000162",
+   "pid": "aozora",
+   "pages": [],
+   "no": 161,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "山の湯に鷽の雛飼ふ秋の日の二百二十日となりにけるかも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    9,
+    13
+   ]
+  },
+  {
+   "id": "himawari-000163",
+   "pid": "aozora",
+   "pages": [],
+   "no": 162,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "秋たちぬ人と別るる　旅の日の沓打茶屋のきりぎりすかな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    14,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000164",
+   "pid": "aozora",
+   "pages": [],
+   "no": 163,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "もの振りてわが名よぶらし　うかららを沓打茶屋の高處より見し",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    18,
+    23
+   ],
+   "ruby": [
+    {
+     "a": "高處",
+     "r": "たかど"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000165",
+   "pid": "aozora",
+   "pages": [],
+   "no": 164,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "空青し人と別れし高原に耳鳴りににし音のきこゆる",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    11,
+    17
+   ],
+   "ruby": [
+    {
+     "a": "高原",
+     "r": "たかはら"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000166",
+   "pid": "aozora",
+   "pages": [],
+   "no": 165,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "秋深み黒き蝗の　一つゐて羽すり鳴けり赭土の路",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    12,
+    18
+   ]
+  },
+  {
+   "id": "himawari-000167",
+   "pid": "aozora",
+   "pages": [],
+   "no": 166,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "谿の霧この湯の宿の　一百のランプを戀ひて捲き來るらし",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    13,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000168",
+   "pid": "aozora",
+   "pages": [],
+   "no": 167,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "秋深み石の上にも葉ずゑにも蜻蛉らを見ずはやもほろびし",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    13,
+    19
+   ],
+   "ruby": [
+    {
+     "a": "蜻蛉",
+     "r": "あきつ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000169",
+   "pid": "aozora",
+   "pages": [],
+   "no": 168,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "西海に平氏の亡ぶさまににて山にうせたるあはれ蜻蛉ら",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    13,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000170",
+   "pid": "aozora",
+   "pages": [],
+   "no": 169,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "わが歌のかばかり　調べあやふしと兎跳ねたる朝の斷崖",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    16,
+    21
+   ],
+   "ruby": [
+    {
+     "a": "斷崖",
+     "r": "きりぎし"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000171",
+   "pid": "aozora",
+   "pages": [],
+   "no": 170,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "雞一羽ねむげに　ここに坐りたるあけの雞冠のそれもたふれし",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    15,
+    21
+   ],
+   "ruby": [
+    {
+     "a": "雞冠",
+     "r": "とさか"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000172",
+   "pid": "aozora",
+   "pages": [],
+   "no": 171,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "つばくらら　泥うちつけしわが部屋の　玻璃戸もよろし白馬嶽見ゆ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    12,
+    25,
+    28
+   ],
+   "ruby": [
+    {
+     "a": "泥",
+     "r": "ひぢ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000173",
+   "pid": "aozora",
+   "pages": [],
+   "no": 172,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "高原の奧草野といふに熊笹を伐る山人らの笹もて葺ける小屋三四あり",
+   "author": "",
+   "text": "あしびきの山の麓の秋祭り草野の小屋に人らをらずも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    12,
+    18
+   ]
+  },
+  {
+   "id": "himawari-000174",
+   "pid": "aozora",
+   "pages": [],
+   "no": 173,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "今宵また不知火見ゆと　國原の長野の街の灯をめづるかな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    14,
+    19
+   ],
+   "ruby": [
+    {
+     "a": "灯",
+     "r": "ひ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000175",
+   "pid": "aozora",
+   "pages": [],
+   "no": 174,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "ひもすがら山の小徑の落葉を踐むをよろこぶあはれなるさが",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    13,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000176",
+   "pid": "aozora",
+   "pages": [],
+   "no": 175,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "懸巣どり羽たたき急に歸りくるあなはろばろし紅葉の谿は",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    14,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000177",
+   "pid": "aozora",
+   "pages": [],
+   "no": 176,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "名なし山この日おもてに楢の木の　落葉する日も啼ける鶯",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    11,
+    22
+   ]
+  },
+  {
+   "id": "himawari-000178",
+   "pid": "aozora",
+   "pages": [],
+   "no": 177,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "笠ヶ嶽笠かたむけてかへりみる平床の原をわがいそぐなり",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    14,
+    19
+   ],
+   "ruby": [
+    {
+     "a": "平床",
+     "r": "ひらとこ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000179",
+   "pid": "aozora",
+   "pages": [],
+   "no": 178,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "平床の　原のみんなみ色ふりし旗をたてたる熊の湯どころ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    10,
+    14,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000180",
+   "pid": "aozora",
+   "pages": [],
+   "no": 179,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "あなあはれいまだもありし黄の蝶のこの裏山の樺をめぐれる",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    16,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000181",
+   "pid": "aozora",
+   "pages": [],
+   "no": 180,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "いまはとて黄の羽衣のここに舞ふ落葉のころの裏山の蝶",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    15,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000182",
+   "pid": "aozora",
+   "pages": [],
+   "no": 181,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "遠方は妙高嶽の秀のみ見え紅葉の谿に狹霧流らふ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    12,
+    17
+   ],
+   "ruby": [
+    {
+     "a": "遠方",
+     "r": "をちかた"
+    },
+    {
+     "a": "秀",
+     "r": "ほ"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000183",
+   "pid": "aozora",
+   "pages": [],
+   "no": 182,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "いづこより　こし烏かも火焔なす紅葉林に半日啼きゐし",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    11,
+    15,
+    19
+   ],
+   "ruby": [
+    {
+     "a": "火焔",
+     "r": "ほのほ"
+    },
+    {
+     "a": "紅葉林",
+     "r": "こうえふりん"
+    },
+    {
+     "a": "半日",
+     "r": "ひなか"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000184",
+   "pid": "aozora",
+   "pages": [],
+   "no": 183,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "鶴作のはだら佐渡牛みすず刈る　信濃の篠を負ひて下るも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    9,
+    20
+   ],
+   "ruby": [
+    {
+     "a": "鶴作",
+     "r": "つるさく"
+    },
+    {
+     "a": "佐渡牛",
+     "r": "さどつこ"
+    },
+    {
+     "a": "篠",
+     "r": "すず"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000185",
+   "pid": "aozora",
+   "pages": [],
+   "no": 184,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "實の赤き眞弓の枝を甕に入れこころ足らふににたるひととき",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    13,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000186",
+   "pid": "aozora",
+   "pages": [],
+   "no": 185,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "二ひらの　三ひらの落葉枕邊に甕の眞弓のふらしたり朝",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    11,
+    14,
+    19
+   ]
+  },
+  {
+   "id": "himawari-000187",
+   "pid": "aozora",
+   "pages": [],
+   "no": 186,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "何の葉か一ひら高く空に舞ふ谿の上なる木枯しの宿",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    13,
+    18
+   ]
+  },
+  {
+   "id": "himawari-000188",
+   "pid": "aozora",
+   "pages": [],
+   "no": 187,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "大工ひとり物置小屋にこもりゐて冬さりにけり臼をつくれる",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    15,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000189",
+   "pid": "aozora",
+   "pages": [],
+   "no": 188,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "山峽の雪の日暮れにともしたるランプの火屋の指のあとかな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    14,
+    21
+   ],
+   "ruby": [
+    {
+     "a": "火屋",
+     "r": "ほや"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000190",
+   "pid": "aozora",
+   "pages": [],
+   "no": 189,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "鎗ヶ嶽雲の間に躍りたる晴れやめでたき神無月かな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    11,
+    18
+   ]
+  },
+  {
+   "id": "himawari-000191",
+   "pid": "aozora",
+   "pages": [],
+   "no": 190,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "旅人の伴ひてこし赭き犬もの追ふさまに走り勇みき",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    11,
+    18
+   ]
+  },
+  {
+   "id": "himawari-000192",
+   "pid": "aozora",
+   "pages": [],
+   "no": 191,
+   "maki": "發哺温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "實をもてる柿の數株のしだり枝のとりめぐりたる家ゐひそけし",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    15,
+    22
+   ]
+  },
+  {
+   "id": "himawari-000193",
+   "pid": "aozora",
+   "pages": [],
+   "no": 192,
+   "maki": "上林温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "雪の村このかた岡に　陽をうけていささかばかり竹のある　よし",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    15,
+    22
+   ]
+  },
+  {
+   "id": "himawari-000194",
+   "pid": "aozora",
+   "pages": [],
+   "no": 193,
+   "maki": "上林温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "人戀ひし藁家の屋根に鶺鴒の　一羽ゐて啼く春の夕ぐれ",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    4,
+    10,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000195",
+   "pid": "aozora",
+   "pages": [],
+   "no": 194,
+   "maki": "上林温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "つくつくしほのかに花粉散らしたり蜥蜴の藍のふれて走りし",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    5,
+    16,
+    21
+   ]
+  },
+  {
+   "id": "himawari-000196",
+   "pid": "aozora",
+   "pages": [],
+   "no": 195,
+   "maki": "上林温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "燧嶽消ぬがに淡し　月の出の夕べは閉す　かたくりの花",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    2,
+    6,
+    13
+   ],
+   "ruby": [
+    {
+     "a": "燧",
+     "r": "ひうち"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000197",
+   "pid": "aozora",
+   "pages": [],
+   "no": 196,
+   "maki": "上林温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "燧嶽　ほのかに見ゆとわが妻は月をそがひに立ちにけるかも",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    10,
+    14,
+    20
+   ]
+  },
+  {
+   "id": "himawari-000198",
+   "pid": "aozora",
+   "pages": [],
+   "no": 197,
+   "maki": "上林温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "階畑の杉の林のへりをゆくかの蛇捕りはうなじ垂れてし",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    12,
+    18
+   ],
+   "ruby": [
+    {
+     "a": "階畑",
+     "r": "しなばた"
+    }
+   ]
+  },
+  {
+   "id": "himawari-000199",
+   "pid": "aozora",
+   "pages": [],
+   "no": 198,
+   "maki": "上林温泉にて",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "蛇の腹かの蛇捕りの手に垂れて光りつつ丘を　越えてけるかな",
+   "sachu": "",
+   "poems": [],
+   "lb": [
+    3,
+    14,
+    18
+   ]
+  }
+ ],
+ "poems": [],
+ "catalog": {
+  "work_id": "himawari",
+  "work": "短歌集 日まはり",
+  "yomi": "たんかしゅう ひまわり",
+  "category": "近代歌集",
+  "era": "昭和時代",
+  "author": "三好達治",
+  "kind": "kashu",
+  "blocks": 199,
+  "chars": 5032,
+  "poems": 198,
+  "yaku": 0,
+  "editions": 1,
+  "updated": "2026-11-21",
+  "updated_at": "2026-11-21T19:18:35+09:00"
+ }
+}
