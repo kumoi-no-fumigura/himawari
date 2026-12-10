@@ -23,11 +23,13 @@
    "url": "https://www.aozora.gr.jp/cards/001749/card55869.html"
   }
  ],
- "status": "未校正",
+ "status": "下校正済み",
  "license": {
   "text": "CC0 1.0"
  },
- "translation": null,
+ "translation": {
+  "count": 199
+ },
  "blocks": [
   {
    "id": "himawari-000001",
@@ -4289,7 +4291,7 @@
   "blocks": 199,
   "chars": 5032,
   "poems": 198,
-  "yaku": 0,
+  "yaku": 199,
   "editions": 1,
   "updated": "2026-11-21",
   "updated_at": "2026-11-21T19:18:35+09:00"
